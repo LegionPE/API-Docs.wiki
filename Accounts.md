@@ -27,3 +27,8 @@ GET /api/Name2Uid.php
   }
 }
 ```
+
+## Basic Authentication (BA)
+There are two methods to authenticate as a user using BA: UID + hash _or_ username + hash.
+
+Passwords REALLY SHOULD NOT be sent through 
