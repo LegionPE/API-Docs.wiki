@@ -4,6 +4,7 @@ This wiki documents the LegionPE API. Please [create an issue](../issues) if you
 
 1. [Overview of the API](#Overview)
 1. [Accounts and authentication](Accounts)
+1. [User information](User)
 
 Overview
 ===
