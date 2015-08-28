@@ -16,3 +16,14 @@ GET /api/Name2Uid.php
 | Name | Type | Description |
 | :-: | :-: | :-: |
 | uid | number | The result user ID |
+
+##### Example Response
+```json
+{
+  "status": true,
+  "error": null,
+  "data": {
+    "uid": 3
+  }
+}
+```
