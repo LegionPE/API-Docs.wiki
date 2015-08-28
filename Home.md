@@ -2,4 +2,37 @@ Contents
 ===
 This wiki documents the LegionPE API. Please [create an issue](../issues) if you have any requests or found any bugs.
 
-1. [Overview of accounts and authentication](Accounts)
+1. [Overview of the API](#Overview)
+1. [Accounts and authentication](Accounts)
+
+Overview
+===
+Requests should be sent in HTTP format to `http://legionpvp.eu/api/*`.
+
+In this documentation, each component consists of _parameters_ and _response data_.
+
+Parameters are data sent using GET or POST.
+
+The response of each successful request is like this:
+
+```json
+{
+  "status": true,
+  "error": null,
+  "data": responseData
+}
+```
+
+where `responseData` is an object with the structure as described in _response data_.
+
+For each unsuccessful request, the response is like this:
+
+```json
+{
+  "status": false,
+  "error": errorMessage,
+  "data": {}
+}
+```
+
+where `errorMessage` is a string containing a human-readable error information. It should be directly displayed to the user. However, it may also show mistakes done by the developer of the client.
