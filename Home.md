@@ -32,7 +32,7 @@ For each unsuccessful request, the response is like this:
 {
   "status": false,
   "error": errorMessage,
-  "data": {}
+  "data": null
 }
 ```
 
