@@ -13,7 +13,7 @@ Note: if the name of a field is in the format `a.b`, that means that the object 
 | lastip | string | last IP address authenticated with |
 | histip | Array <string> | an array of IP addresses authenticated with  |
 | status | number | status of the user - 0 for offline, 1 for online, 2 for transferring |
-| lastserver.ip | object ([Server](#Server)) or null | the server the user last went on or `null` |
+| lastserver | object ([Server](#Server)) or null | the server the user last went on or `null` |
 | lastses | number | the game type of the server the user last went on |
 | authuuid | string | the last UUID the user authenticated with |
 | coins | number | the coins balance of the user. It can be negative and/or decimal. |
