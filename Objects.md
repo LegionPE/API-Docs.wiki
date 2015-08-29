@@ -13,8 +13,7 @@ Note: if the name of a field is in the format `a.b`, that means that the object 
 | lastip | string | last IP address authenticated with |
 | histip | Array <string> | an array of IP addresses authenticated with  |
 | status | number | status of the user - 0 for offline, 1 for online, 2 for transferring |
-| lastserver.ip | string | the IP address of the server the user last went on (can be an invalid value) |
-| lastserver.port | int | the port of the server the user last went on (can be an invalid value) |
+| lastserver.ip | object ([Server](#Server)) or null | the server the user last went on or `null` |
 | lastses | number | the game type of the server the user last went on |
 | authuuid | string | the last UUID the user authenticated with |
 | coins | number | the coins balance of the user. It can be negative and/or decimal. |
@@ -50,3 +49,9 @@ Note: if the name of a field is in the format `a.b`, that means that the object 
 | kills | number | the number of kills |
 | deaths | number | the number of deaths |
 | maxStreak | number | the maximum number of kill streaks the user ever had |
+
+## Server
+| Name | Type | Description |
+| :-: | :-: | :-: |
+| ip | string | IPv4 address (e.g. `127.0.0.1` or `example.com`) |
+| port | number | port number ranging from 0 to 65535 |
