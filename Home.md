@@ -41,4 +41,4 @@ where `errorMessage` is a string containing a human-readable error information. 
 In order to make it easier for developers to read, an extra GET parameter `fancy` (value-insensitive) can be used to make the result JSON data formatted with spaces and line breaks.
 
 # Termininology
-Some terms used in this documentation are defined in [RFC 2119](https://www.ietf.org/rfc/rfc2119.txt) and [RFC 6919](https://www.ietf.org/rfc/rfc6919.txt).
+Some terms used in this documentation are defined in [RFC 2119](https://www.ietf.org/rfc/rfc2119.txt) and [RFC 6919](https://www.ietf.org/rfc/rfc6919.txt). JSON standards are from [PHP function json_encode](http://php.net/json-encode), which conforms to [RFC 7159](http://ietf.org/rfc/rfc7159.txt).
