@@ -13,37 +13,37 @@ Note: if the name of a field is in the format `a.b`, that means that the object 
 | lastIp | string | last IP address authenticated with |
 | histIp | Array <string> | an array of IP addresses authenticated with  |
 | status | number | status of the user - 0 for offline, 1 for online, 2 for transferring |
-| lastServer | object ([Server](#Server)) or null | the server the user last went on or `null` |
+| lastServer | object ([Server](#server)) or null | the server the user last went on or `null` |
 | lastSession | number | the game type of the server the user last went on |
 | authUuid | string | the last UUID the user authenticated with |
 | coins | number | the coins balance of the user. It can be negative and/or decimal. |
 | registration | number | the Unix timestamp when the user was registered |
 | lastOnline | number | the Unix timestamp when the user was last online |
 | onlineTime | number | the number of seconds the user has been online |
-| config | object ([PlayerConfig](#PlayerConfig)) | a bitmask of the user's settings |
-| label | object ([Label](#Label)) | the custom label the user wants to use |
+| config | object ([PlayerConfig](#playerconfig)) | a bitmask of the user's settings |
+| label | object ([Label](#label)) | the custom label the user wants to use |
 | skin | string | the hexadecimal representation of the user's face skin (an RGBA map) |
 | lastGrind | number | the Unix timestamp when the user last used coin grinding |
-| rank | object ([Rank](#Rank)) | a bitmask of the user's rank and permissions |
+| rank | object ([Rank](#rank)) | a bitmask of the user's rank and permissions |
 | warningPoints | number | the number of warning points the user has received |
 | lastWarn | number | the Unix timestamp when the user was last warned (default 0) |
-| team | object ([Team](#Team)) | the team of the user |
+| team | object ([Team](#team)) | the team of the user |
 | teamRank | number | the user's rank in the team |
 | teamJoinTime | number | the Unix timestamp when the user joined the team |
 | teamPoints | number | the number of team points the user has earned for the team |
 | ignoring | Array <number> | an array of user IDs the user is ignoring (if BA authenticates the client as a normal user not equal to this `Player`, the array will be empty or the BA client's user ID) |
 | email | string | the email the user claims to use |
-| pvpStats | object ([PvpStats](#PvpStats)) | PvP (Classic PvP + Kit PvP) statistics |
-| spleefStats | object ([SpleefStats](#SpleefStats)) | Spleef statistics |
-| parkourStats | object ([ParkourStats](#ParkourStats)) | Parkour statistics |
+| pvpStats | object ([PvpStats](#pvpstats)) | PvP (Classic PvP + Kit PvP) statistics |
+| spleefStats | object ([SpleefStats](#spleefstats)) | Spleef statistics |
+| parkourStats | object ([ParkourStats](#parkourstats)) | Parkour statistics |
 
 ## Relation
 | Name | Type | Description |
 | :-: | :-: | :-: |
-| myUid | number | the user ID for the user considered as "me" |
+| myUid | number | the user ID for the user considered as "me" (the Player that owns this object) |
 | hisUid | number | the user ID for the user considered as "the target" |
 | level | number | the current level between the two users |
-| requested | number | the requested friend level between the two users |
+| requestedLevel | number | the requested friend level between the two users |
 | isOut | boolean | indicates if the `requested` level is requested by "me" or "the target"; value is not determined if there is no request |
 
 ## PvpStats
