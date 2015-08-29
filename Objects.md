@@ -33,6 +33,9 @@ Note: if the name of a field is in the format `a.b`, that means that the object 
 | teamPoints | number | the number of team points the user has earned for the team |
 | ignoring | Array <number> | an array of user IDs the user is ignoring (if BA authenticates the client as a normal user not equal to this `Player`, the array will be empty or the BA client's user ID) |
 | email | string | the email the user claims to use |
+| pvpStats | object ([PvpStats](#PvpStats)) | PvP (Classic PvP + Kit PvP) statistics |
+| spleefStats | object ([SpleefStats](#SpleefStats)) | Spleef statistics |
+| parkourStats | object ([ParkourStats](#ParkourStats)) | Parkour statistics |
 
 ## Relation
 | Name | Type | Description |
@@ -43,7 +46,7 @@ Note: if the name of a field is in the format `a.b`, that means that the object 
 | requested | number | the requested friend level between the two users |
 | isOut | boolean | indicates if the `requested` level is requested by "me" or "the target"; value is not determined if there is no request |
 
-## PvpGameData
+## PvpStats
 | Name | Type | Description |
 | :-: | :-: | :-: |
 | kills | number | the number of kills |
@@ -100,4 +103,3 @@ Note: if the name of a field is in the format `a.b`, that means that the object 
 | totalPoints | number | team points including player team points |
 | founderUid | number | the user ID of the founder of the team |
 | isOpen | boolean | whether the team is open |
-
