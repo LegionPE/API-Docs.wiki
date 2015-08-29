@@ -33,6 +33,7 @@ Note: if the name of a field is in the format `a.b`, that means that the object 
 | teamPoints | number | the number of team points the user has earned for the team |
 | ignoring | Array <number> | an array of user IDs the user is ignoring (if BA authenticates the client as a normal user not equal to this `Player`, the array will be empty or the BA client's user ID) |
 | email | string | the email the user claims to use |
+| friends | Array <object ([Relation](#relation))> | an array of [Relation](#relation)s used by GitHub |
 | pvpStats | object ([PvpStats](#pvpstats)) | PvP (Classic PvP + Kit PvP) statistics |
 | spleefStats | object ([SpleefStats](#spleefstats)) | Spleef statistics |
 | parkourStats | object ([ParkourStats](#parkourstats)) | Parkour statistics |
