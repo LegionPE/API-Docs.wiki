@@ -43,7 +43,7 @@ Note: if the name of a field is in the format `a.b`, that means that the object 
 | myUid | number | the user ID for the user considered as "me" (the Player that owns this object) |
 | hisUid | number | the user ID for the user considered as "the target" |
 | level | number | the current level between the two users |
-| requestedLevel | number | the requested friend level between the two users |
+| requestedLevel | number | the requested friend level between the two users; same as `level` if there is no request |
 | isOut | boolean | indicates if the `requested` level is requested by "me" or "the target"; value is not determined if there is no request |
 
 ## PvpStats
