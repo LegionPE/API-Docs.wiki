@@ -6,7 +6,7 @@ GET /api/Player.php
 ##### Parameters
 | Name | Type | Description |
 | :-: | :-: | :-: |
-| uid | number | user ID of the target player |
+| player | number | user ID of the target player |
 
 ##### Response Data
 | Name | Type | Description |
