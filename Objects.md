@@ -104,3 +104,5 @@ Note: if the name of a field is in the format `a.b`, that means that the object 
 | totalPoints | number | team points including player team points |
 | founderUid | number | the user ID of the founder of the team |
 | isOpen | boolean | whether the team is open |
+
+## TODO: Kit, KitEntry, Purchase, ServerStatus, SpleefStats
