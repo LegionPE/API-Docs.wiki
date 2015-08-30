@@ -16,7 +16,7 @@ Class refers to gametype. Objects like chat messages, kits, purchases, and of co
 ## Status
 The status of a player can be `offline` (0), `online` (1) or `transferring` (2).
 
- ## Label Approved
+## Label Approved
 The approval status of a label can be:
 
 | Constant value | Explanation |
