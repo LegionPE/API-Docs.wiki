@@ -75,7 +75,7 @@ Note: if the name of a field is in the format `a.b`, that means that the object 
 | :-: | :-: | :-: |
 | lid | number | label ID |
 | value | string | the value of the label |
-| approved | number | the extent of approval (TODO: documentation) |
+| approved | number | [the approval status](Constants#label-approved) |
 | staffInCharge | string **OR** null | the name of staff in charge, or `null` |
 
 ## Rank
